@@ -49,7 +49,7 @@ To become a skilled engineer by improving my technical knowledge, practical expe
 
 🤝 Connect With Me
 
-GitHub: https://github.com/YOUR-USERNAME
+GitHub: https://github.com/mani05062008
 
 LinkedIn: Add your LinkedIn profile URL here.
 
