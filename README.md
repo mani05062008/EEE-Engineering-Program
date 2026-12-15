@@ -51,7 +51,7 @@ To become a skilled engineer by improving my technical knowledge, practical expe
 
 GitHub: https://github.com/mani05062008
 
-LinkedIn: Add your LinkedIn profile URL here.
+LinkedIn:https://www.linkedin.com/in/manikandan-s/
 
 ---
 
